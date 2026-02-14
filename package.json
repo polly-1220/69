@@ -1,0 +1,21 @@
+{
+  "name": "69",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/polly-1220/69.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/polly-1220/69/issues"
+  },
+  "homepage": "https://github.com/polly-1220/69#readme"
+}
